@@ -139,7 +139,7 @@ function onGroupOption(option, group) {
     panel.dialog.open({
       component: 'k-remove-dialog',
       props: {
-        text: panel.t('field.navigationgroups.group.delete.confirm', { name: group.title })
+        text: panel.th('field.navigationgroups.group.delete.confirm', { name: group.title })
       },
       on: {
         submit: () => {

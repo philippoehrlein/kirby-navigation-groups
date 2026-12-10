@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "baad3608caaf870ba41807de4ebca661",
+    "content-hash": "60f8fa463e380128c3d410437c59ac1b",
     "packages": [
         {
             "name": "christian-riesen/base32",
